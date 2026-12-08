@@ -618,6 +618,17 @@ body.menu-open { overflow: hidden; }
   margin: 0 auto 30px;
   font-size: 1.02rem;
 }
+.venues-ig-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--cyan-bright);
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 26px;
+}
+.venues-ig-link .icon { width: 18px; height: 18px; }
+.venues-ig-link:hover { color: var(--white); }
 
 /* ---------- CTA Accent ---------- */
 .cta-accent {
